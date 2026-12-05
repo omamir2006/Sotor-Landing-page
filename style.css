@@ -59,6 +59,12 @@ h3{font-size:18px;font-weight:600;color:var(--green)}
 
 /* Form */
 .form-section{background:var(--green-50)}
+/* Price reminder under the form subtitle */
+.price-hint{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:100%;width:fit-content;
+  margin:8px 0 4px;padding:4px 12px;font-size:13px;line-height:1.7;color:var(--green-700);
+  background:var(--cream);border:1px solid var(--sand-200);border-radius:10px}
+.price-hint b{font-weight:600;color:var(--green)}
+.price-hint .sep{color:var(--gold-700)}
 .progress{height:6px;background:var(--green-200);border-radius:3px;overflow:hidden;margin:8px 0}
 .bar{height:100%;width:0;background:var(--gold);transition:width .3s}
 .step-count{font-size:13px;color:var(--green-600);margin-bottom:12px}

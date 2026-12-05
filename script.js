@@ -1,4 +1,8 @@
 (function () {
+  // Single source of truth for the service price, used in the form's price reminder and price cards.
+  var PRICE = '20,000';
+  document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = PRICE; });
+
   var steps = Array.prototype.slice.call(document.querySelectorAll('.step'));
   var form = document.getElementById('callForm');
   var next = document.getElementById('next');
