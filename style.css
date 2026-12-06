@@ -5,8 +5,8 @@
   --cream:#F4E8D2; --sand-50:#FCF6EA; --sand-200:#E3D8C3; --sand-700:#534F49;
   --gold:#F2B400; --gold-700:#6D4700;
   --ink:#1B1F1F; --error:#B42E1E;
-  --font-head:'Noto Kufi Arabic','Noto Sans Arabic',sans-serif;
-  --font-body:'Noto Sans Arabic','Noto Sans',sans-serif;
+  --font-head:'Cairo','Noto Kufi Arabic',sans-serif;
+  --font-body:'Cairo','Noto Sans Arabic',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -128,8 +128,9 @@ input:focus,textarea:focus{outline:3px solid var(--gold);border-color:var(--gree
 .scope-block.part{border-right-color:var(--gold)}
 .scope-block.no{border-right-color:var(--sand-200);background:var(--cream)}
 .scope-list{list-style:none;display:grid;gap:10px}
-.scope-list li{font-size:15px;line-height:1.8;color:var(--sand-700)}
-.scope-list b{display:block;font-family:var(--font-head);font-weight:600;font-size:15px;color:var(--green)}
+.scope-list li{font-size:16px;line-height:1.8;color:var(--sand-700)}
+.scope-list b{display:block;font-family:var(--font-head);font-weight:600;font-size:17px;color:var(--green)}
+.scope-list b::after{content:":"}
 .scope-close{margin:18px 0 16px;font-size:16px;color:var(--green-800)}
 @media (min-width:720px){.scope-grid{grid-template-columns:1fr 1fr;gap:16px}}
 
